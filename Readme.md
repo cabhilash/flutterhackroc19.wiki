@@ -1,4 +1,4 @@
-Welcome to the flutter app code . 
+Welcome to the flutter app code
 
 This is the app for mentoring
 
